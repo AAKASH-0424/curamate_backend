@@ -1,0 +1,66 @@
+disease_id,condition_keywords,min_duration_days,score_weight
+flu,"fever,cough,body ache",2,5
+flu,"fever,headache",1,3
+flu,"chills, fatigue",2,4
+common_cold,"runny nose,sore throat",1,3
+common_cold,"sneezing,congestion",1,2
+common_cold,"mild fever",1,2
+gastro,"vomiting,diarrhea",1,5
+gastro,"abdominal pain, nausea",1,4
+gastro,"dehydration, fever",2,3
+migraine,"severe headache,nausea",1,5
+migraine,"light sensitivity,throbbing pain",1,4
+migraine,"one side headache",1,3
+meningitis,"fever,stiff neck",1,8
+meningitis,"headache,confusion",1,6
+meningitis,"nausea, sensitivity to light",1,5
+pneumonia,"fever,cough,shortness of breath",2,7
+pneumonia,"chest pain,fatigue",2,5
+pneumonia,"high fever, chills",1,6
+bronchitis,"persistent cough,mucus",3,5
+bronchitis,"chest discomfort,shortness of breath",2,4
+bronchitis,"wheezing,fatigue",2,3
+sinusitis,"facial pain,congestion",3,4
+sinusitis,"headache,thick nasal discharge",2,3
+sinusitis,"pressure around eyes, forehead",2,4
+allergic_rhinitis,"sneezing,runny nose",1,3
+allergic_rhinitis,"itchy eyes,nasal congestion",1,3
+allergic_rhinitis,"seasonal symptoms",1,2
+asthma,"wheezing,shortness of breath",1,6
+asthma,"chest tightness,coughing",1,5
+asthma,"worsens at night, exercise",1,4
+hypertension,"headache,dizziness",7,3
+hypertension,"chest pain,shortness of breath",7,4
+hypertension,"fatigue, nosebleeds",7,2
+diabetes,"increased thirst,frequent urination",7,5
+diabetes,"fatigue,blurred vision",7,4
+diabetes,"slow healing, frequent infections",14,3
+urinary_tract_infection,"burning urination,frequent urination",1,6
+urinary_tract_infection,"cloudy urine,pelvic pain",1,5
+urinary_tract_infection,"fever, back pain",2,4
+hiv_aids,"fatigue, swollen lymph nodes",14,5
+hiv_aids,"weight loss, night sweats",14,6
+tuberculosis,"persistent cough, night sweats",21,7
+tuberculosis,"weight loss, blood in sputum",21,8
+heart_disease,"chest pain, shortness of breath",7,6
+heart_disease,"irregular heartbeat, dizziness",7,5
+stroke,"sudden numbness, confusion",1,9
+stroke,"severe headache, trouble speaking",1,8
+arthritis,"joint pain, stiffness",30,4
+arthritis,"swelling, decreased range of motion",30,5
+depression,"persistent sadness, fatigue",14,3
+depression,"loss of interest, sleep changes",14,4
+anxiety,"excessive worry, restlessness",14,3
+anxiety,"rapid heartbeat, sweating",1,4
+cancer,"unexplained weight loss, fatigue",30,6
+cancer,"persistent pain, lumps",30,7
+diabetes_type2,"increased thirst, frequent urination",7,5
+diabetes_type2,"blurred vision, slow healing",7,4
+epilepsy,"seizures, convulsions",1,8
+epilepsy,"temporary confusion, loss of consciousness",1,7
+eczema,"itchy skin, red patches",7,3
+eczema,"dry skin, cracked skin",7,3
+osteoporosis,"back pain, loss of height",365,4
+osteoporosis,"stooped posture, bone fractures",365,5
+thyroid_disorder,"weight changes, fatigue",30,3
+thyroid_disorder,"temperature sensitivity, heart rate changes",30,4
